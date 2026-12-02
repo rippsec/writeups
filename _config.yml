@@ -1,7 +1,7 @@
 title: "RIPPSEC" # placeholder — change to taste
 description: "Writeups, research, and notes."
 author: "RIPPSEC"
-url: "https://rippsec.com"
+url: "https://writeups.rippsec.com"
 baseurl: ""
 
 permalink: /:year/:month/:day/:title/
