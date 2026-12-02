@@ -2,16 +2,16 @@
  * Dark theme (default)
  */
 :root[data-theme="dark"] {
-  --base-color: #DBDBDB;
-  --background-color: #000;
+  --base-color: #d0d0d0;
+  --background-color: #1e2227;
   --text-color: var(--base-color);
   --link-color: var(--base-color);
-  --placeholder-color: #777;
-  --border: dashed 1px rgba(219, 219, 219, 0.5);
-  --selection-background: rgba(219, 219, 219, 0.95);
-  --selection-text: #000;
-  --muted-color: #888;
-  --code-bg: #0a0a0a;
+  --placeholder-color: #8a9099;
+  --border: dashed 1px rgba(208, 208, 208, 0.45);
+  --selection-background: rgba(242, 242, 242, 0.95);
+  --selection-text: #1e2227;
+  --muted-color: #8a9099;
+  --code-bg: #181b1f;
 
   --code-color-1: #aaaaaa; --code-color-2: #ffffcc; --code-color-3: #F00000; --code-color-4: #F0A0A0;
   --code-color-5: #b38aff; --code-color-6: #5ba711; --code-color-7: #e4e477; --code-color-8: #000080;
